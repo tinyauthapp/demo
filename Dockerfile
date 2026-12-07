@@ -11,7 +11,7 @@ RUN go mod download
 RUN CGO_ENABLED=0 go build -o demo -ldflags "${LDFLAGS}"
 
 # Runner
-FROM alpine:3.24 AS runner
+FROM alpine:3.25 AS runner
 
 WORKDIR /demo
 
